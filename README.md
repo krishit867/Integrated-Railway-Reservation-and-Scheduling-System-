@@ -1,0 +1,2 @@
+# Integrated-Railway-Reservation-and-Scheduling-System-
+Integrated Railway Reservation and Scheduling System is a web-based application that allows users to search trains, check seat availability, book and cancel tickets, and view schedules. It also enables administrators to manage train details, routes, and seat allocation, improving efficiency and providing a smooth digital railway booking experience.
